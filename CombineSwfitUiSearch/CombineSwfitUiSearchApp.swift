@@ -11,7 +11,8 @@ import SwiftUI
 struct CombineSwfitUiSearchApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+//            SearchView()
+            LoginView()
         }
     }
 }
